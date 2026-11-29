@@ -25,7 +25,7 @@
 | Reporting & EOD | Outlet-level reports, end-of-day report generation and export |
 | Offline mode | Terminal-disconnected operation with reconciliation on sync |
 | Loyalty coupling | Redemption of loyalty rewards at the table |
-| Admin console | RFW pages incl. shared Shield policy admin |
+| Admin console | SDUI pages incl. shared Shield policy admin |
 
 **What the service does NOT own (business boundary)**
 

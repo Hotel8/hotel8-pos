@@ -28,7 +28,7 @@ tenant-isolation, and event contracts as the rest of the vertical.
 POS shares the vertical's construction: shell-owned boot (registration,
 PQ-TLS, capped pool, Shield engine with hot-reload, outbox relay, audit-journal
 pusher), handler-level Shield gating, state machines for check and order
-lifecycles, and the standard RFW admin surface.
+lifecycles, and the standard SDUI admin surface.
 
 ```mermaid
 graph TD

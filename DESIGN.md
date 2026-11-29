@@ -7,7 +7,7 @@
 `pos.modifier_groups`, `pos.payments`, `pos.tables`, `pos.service_areas`,
 `pos.printer_groups`, `pos.revenue_centers`, `pos.tax_groups`, `pos.outlets`,
 + producer tables `pos.outbox` / `pos.audit_journal`); event family `pos`;
-RFW admin pages; the check/order lifecycle machines.
+SDUI admin pages; the check/order lifecycle machines.
 
 **NOT owned:** room inventory and rates (hotel8:pms), folio settlement
 (hotel8:pms cashiering) beyond the room-charge hand-off, money movement
@@ -40,7 +40,7 @@ graph TD
 graph TD
     subgraph container["hotel8:pos"]
         API[/"v1 outlets, tables, menu, orders, checks, payments, reports"/]
-        ADMIN[/v1/admin/ui/* RFW/]
+        ADMIN[/v1/admin/ui/* SDUI/]
         SM[CheckState + OrderState machines]
         OUT[(pos.outbox)]
         POL[Shield engine]
@@ -181,7 +181,7 @@ stateDiagram-v2
   scope gate (`hotel8:pos:guest:write`), which the guest session carries via
   the BFF instead of staff scopes.
 
-**Admin/RFU**: RFW pages + shared policy admin trio (same construction as
+**Admin/RFU**: SDUI pages + shared policy admin trio (same construction as
 PMS).
 
 ### Cross-service data access - decision order (membus → bus → owner API)
