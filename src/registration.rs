@@ -227,6 +227,7 @@ pub fn print(section: Option<String>) -> anyhow::Result<()> {
         service_type: "hotel8:pos",
         subdomain: "hotel8-pos",
         health_path: "/v1/health",
+        exposure: "internal",
         admin_scopes: ADMIN_SCOPES,
         error_codes: &[],
         consent_providers: &[],
