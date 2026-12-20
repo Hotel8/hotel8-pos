@@ -433,6 +433,7 @@ pub async fn lookup_guest_by_room(
         })?;
     let search = state
         .pms_client
+        .for_tenant(env_id)
         .search_reservations(property_id, &[("status", "CHECKED_IN"), ("limit", "200")])
         .await
         .map_err(|e| (StatusCode::BAD_GATEWAY, format!("PMS search failed: {e}")))?;
@@ -509,6 +510,7 @@ pub async fn redeem_package(
         })?;
     let res = state
         .pms_client
+        .for_tenant(env_id)
         .get_reservation(property_id, reservation_id)
         .await;
     let res_ok = match res {
